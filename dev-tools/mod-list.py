@@ -80,7 +80,8 @@ def main(mods_dir: str):
         license_id = project["license"]["id"]
         license_url = project["license"]["url"]
         license_text = f"[{license_id}]({license_url})" if license_url else license_id
-        modrinth_url = f"https://modrinth.com/{project['project_type']}/{project['slug']}"
+        #modrinth_url = f"https://modrinth.com/{project['project_type']}/{project['slug']}"
+        modrinth_url = f"https://modrinth.com/project/{project['id']}"
         source_url = project.get("source_url", "")
         source_part = f" | [Source]({source_url})" if source_url else ""
         description = project["description"]
@@ -89,7 +90,7 @@ def main(mods_dir: str):
 
         print(f"- **{name}** ({license_text}): [Modrinth]({modrinth_url}){source_part}\n<br>*{description}*")
         #print(f"{name}")
-
+        
 if __name__ == "__main__":
     import sys
     if len(sys.argv) != 2:

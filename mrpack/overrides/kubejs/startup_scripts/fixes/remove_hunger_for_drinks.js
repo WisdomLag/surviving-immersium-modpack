@@ -1,5 +1,5 @@
 ItemEvents.modification(event => {
-    const drinkList = [
+    event.modify([
         "festive_delight:christmas_tea",
 
         "fruitsdelight:hawberry_tea",
@@ -49,14 +49,9 @@ ItemEvents.modification(event => {
         "farmersdelight:melon_juice",
 
         "alexsmobs:fish_oil" // it has only saturation by default - makes no sense
-    ]
-
-    for (const itemId of drinkList) {
-        event.modify(itemId, item => {
-            item.foodProperties = food => {
-                food.hunger(0)
-                food.saturation(0)
-            }
-        })
-    }
+    ], item => { item.setFoodProperties(food => {
+            food.hunger(0)
+            food.saturation(0)
+        }) 
+    })
 })

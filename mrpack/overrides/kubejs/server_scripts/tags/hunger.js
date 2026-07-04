@@ -3,7 +3,7 @@ ServerEvents.tags('item', event => {
         return Math.abs(value) < 1e-8
     }
 
-    const ThirstHelper = Java.loadClass('dev.ghen.thirst.api.ThirstHelper')
+    const ThirstHelper = Java.loadClass('cn.mlus.thirst.api.ThirstHelper')
 
     Ingredient.all.itemIds.forEach(itemId => {
         // commented code is for debug only

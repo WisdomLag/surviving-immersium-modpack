@@ -12,6 +12,7 @@ ServerEvents.recipes(event => {
     }
 
     event.remove({id: "delightful:food/matcha_latte"})
+    event.remove({id: "delightful:food/cooking/matcha_latte"})
     addCommonTeaRecipe([
         {tag: "forge:milk"},
         {item: "delightful:matcha"},
@@ -34,14 +35,8 @@ ServerEvents.recipes(event => {
         result: {item: "delightful:berry_matcha_latte"}
     })
 
-    event.remove({id: "delightful:food/cooking/ender_nectar"})
-    addCommonTeaRecipe([
-        {tag: "forge:milk"},
-        {item: "minecraft:ender_eye"},
-        {item: "minecraft:honey_bottle"}
-    ], {item: "delightful:ender_nectar"})
-
     event.remove({id: "farmersdelight:cooking/hawberry_tea"})
+    event.remove({id: "fruitsdelight:cooking/hawberry_tea"})
     addCommonTeaRecipe([
         {item: "minecraft:sugar"},
         {item: "herbalbrews:tea_blossom"},
@@ -50,6 +45,7 @@ ServerEvents.recipes(event => {
     ], {item: "fruitsdelight:hawberry_tea"})
 
     event.remove({id: "farmersdelight:cooking/mango_tea"})
+    event.remove({id: "fruitsdelight:cooking/mango_tea"})
     addCommonTeaRecipe([
         {item: "minecraft:sugar"},
         {item: "herbalbrews:tea_blossom"},
@@ -58,6 +54,7 @@ ServerEvents.recipes(event => {
     ], {item: "fruitsdelight:mango_tea"})
 
     event.remove({id: "farmersdelight:cooking/peach_tea"})
+    event.remove({id: "fruitsdelight:cooking/peach_tea"})
     addCommonTeaRecipe([
         {item: "minecraft:sugar"},
         {item: "herbalbrews:tea_blossom"},
@@ -66,6 +63,7 @@ ServerEvents.recipes(event => {
     ], {item: "fruitsdelight:peach_tea"})
 
     event.remove({id: "farmersdelight:cooking/lychee_cherry_tea"})
+    event.remove({id: "fruitsdelight:cooking/lychee_cherry_tea"})
     addCommonTeaRecipe([
         {item: "minecraft:sugar"},
         {item: "minecraft:cherry_leaves"},
@@ -74,6 +72,7 @@ ServerEvents.recipes(event => {
     ], {item: "fruitsdelight:lychee_cherry_tea"})
 
     event.remove({id: "farmersdelight:cooking/mangosteen_tea"})
+    event.remove({id: "fruitsdelight:cooking/mangosteen_tea"})
     addCommonTeaRecipe([
         {item: "minecraft:sugar"},
         {item: "herbalbrews:tea_blossom"},

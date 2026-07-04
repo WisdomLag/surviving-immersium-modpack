@@ -92,7 +92,7 @@
 	# 0: Off, 1: Particles, 2: On-Screen, 3: Both
 	# ⌄ 
 	#Range: 0 ~ 3
-	"Show Water Effect" = 1
+	"Show Water Effect" = 3
 	#─────────────────────────────────────────────────────────────────────────
 	# The scale of the water droplets on-screen, in scaled "pixels"
 	# ⌄ 
@@ -107,6 +107,11 @@
 	# Can be one of "drink", "pour", or "none"
 	# ⌄ 
 	"Waterskin Secondary Action" = "drink"
+	#─────────────────────────────────────────────────────────────────────────
+	# The opacity of the water droplets on-screen
+	# ⌄ 
+	#Range: 0.0 ~ 1.0
+	"Water Droplet Opacity" = 0.5
 
 [HUD]
 	#─────────────────────────────────────────────────────────────────────────
