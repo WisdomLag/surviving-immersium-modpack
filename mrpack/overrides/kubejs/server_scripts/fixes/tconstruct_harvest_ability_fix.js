@@ -3,6 +3,7 @@ ServerEvents.tags("block", event => {
         "vintagedelight:ghost_pepper_crop",
         "vintagedelight:cucumber_crop",
         "farmersdelight:tomatoes",
+        "farmersdelight:tomatoes_on_rope",
         "fruitsdelight:lemon_tree",
         "delightful:salmonberry_bush",
         "vintagedelight:gearo_berry_bush",

@@ -14,10 +14,17 @@
 
 		[types.stone_type.tconstruct]
 			scorched_stone = true
-			seared_stone = true
 
 		[types.stone_type.mysticalagriculture]
 			soulstone = true
+			witherproof = true
+
+		[types.stone_type.immersiveengineering]
+			hempcrete = true
+			concrete = true
+
+		[types.stone_type.ae2]
+			quartz = true
 
 	[types.cut_block_type]
 
@@ -167,7 +174,7 @@
 			quartz_plate = true
 
 		[types.cut_block_type.festive_delight]
-			gingerbread_block = true
+			gingerbread_bricks = true
 
 		[types.cut_block_type.immersiveengineering]
 			sheetmetal_copper = true
@@ -542,6 +549,7 @@
 			barred_trapdoor = true
 			mystic_trapdoor = true
 			barrel_trapdoor = true
+			whispering_trapdoor = true
 
 		[entries.wood_type.mcwwindows]
 			louvered_shutter = true
@@ -584,6 +592,7 @@
 			mystic_door = true
 			bark_glass_door = true
 			classic_door = true
+			whispering_door = true
 
 		[entries.wood_type.mcwfences]
 			highley_gate = true
@@ -650,6 +659,16 @@
 			parquet = true
 			vertical_trim = true
 			trim = true
+
+		[entries.wood_type.storagedelight]
+			drawer = true
+			glass_cabinet = true
+			drawer_with_books = true
+			small_drawers = true
+			single_door_cabinet = true
+			cabinet_with_glass_doors = true
+			bookshelf_with_door = true
+			drawer_with_door = true
 
 	[entries.leaves_type]
 

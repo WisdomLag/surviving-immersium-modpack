@@ -79,6 +79,9 @@
   "gravestone": {
     "grave": true
   },
+  "engineered_schematics": {
+    "schematic_info": true
+  },
   "mysticalagriculture": {
     "infused_farmland": true,
     "crop": true,
